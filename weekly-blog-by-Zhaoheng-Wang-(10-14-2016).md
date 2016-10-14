@@ -9,5 +9,7 @@ our project requires to use the amazon web service as an platform. However, i ne
 (3) plans for the coming week:
 
 Firstly, i would like to search more information about this platform about how to use the AWS. 
+
 Secondly, our project will focus on collecting data, organizing and analyzing data and implement the database to store the data. Therefore, i should figure out how to implement a NoSQL database on AWS.
+
 Furthermore,i might search some videos about what is the difference between NoSQL and SQL.  
