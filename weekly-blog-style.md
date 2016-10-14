@@ -2,7 +2,7 @@
 
 **Client**: David Barber
 
-** group member: **
+**group member**:
 
 1 Zhaoheng Wang  
 
