@@ -1,13 +1,18 @@
 **Instructor**: D. Kevin McGrath & Kirsten Winters
 
-# Client: David Barber
+**Client**: David Barber
 
-# group member: 
+** group member: **
+
 1 Zhaoheng Wang  
+
 2 Zhi Jiang   
+
 3 Isaac T Chan
 
-Three problem:
+
+**Three problem:**
+
 (1) Plans for the coming week
 
 (2) Your progress since last week
