@@ -1,5 +1,5 @@
-1 [Basic information](#1)
-2 [Others](#2)
+* [Basic information](#1)
+* [Others](#2)
  
 # Basic information
 * **Project:** [Prototype Big Data Archive in a Public Could](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=238)
