@@ -3,7 +3,7 @@
 	* [Week 4](#1.2)
 
 # Fall 2016
-	## Week 3 (10/14/2016)
+## Week 3 (10/14/2016)
 
 Last week we completed the first assignment problem statement. The assignment effectively made me understand the entire condition of this project. This assignment helped me quickly collect all kinds of information about this project. On the other hand, I still learned two kinds of markup languages, and which are LaTex and Markdown. These markup language will be useful tool for I working this project.
 
