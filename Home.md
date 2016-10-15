@@ -9,7 +9,7 @@
 * **Developers:** Zhi Jiang, Isaac T Chan, Zhaoheng Wang
 
 # Others
-**Log Style:**
+**Log Questions:**
 * Plans for the coming week
 * Your progress since last week
 * Any problems you encountered
