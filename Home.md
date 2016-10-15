@@ -1,1 +1,8 @@
-Welcome to the cs461-g56 wiki!
+[TOC]
+# Basic information
+* **Project:** [Prototype Big Data Archive in a Public Could](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=238)
+* **Instructors:** Kirsten Winters, Kevin McGrath
+* **Client:** David Barber
+* **TA:** Nels Oscar
+* **Developers:** Zhi Jiang, Isaac T Chan, Zhaoheng Wang
+
