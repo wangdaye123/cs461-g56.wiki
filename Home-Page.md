@@ -1,5 +1,5 @@
 #CS Senior Capstone
-> Basic information
+> > Basic information
 * **Project:** [Prototype Big Data Archive in a Public Could](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=238)
 * **Instructors:** Kirsten Winters, Kevin McGrath
 * **Client:** David Barber
