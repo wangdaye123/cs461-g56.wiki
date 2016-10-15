@@ -10,6 +10,6 @@
 
 # Others
 **Three problem:**
-1. Plans for the coming week
-2. Your progress since last week
-3. Any problems you encountered
+* Plans for the coming week
+* Your progress since last week
+* Any problems you encountered
