@@ -1,5 +1,6 @@
 1. [Basic information](#1)
-2. [Others](#2)
+2. [Weekly Blog](#2)
+3. [Others](#3)
 	   
 # Basic information
 * **Project:** [Prototype Big Data Archive in a Public Could](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=238)
@@ -7,6 +8,9 @@
 * **Client:** David Barber
 * **TA:** Nels Oscar
 * **Developers:** Zhi Jiang, Isaac T Chan, Zhaoheng Wang
+
+# Weekly Blog
+* [Zhi Jiang]
 
 # Others
 **Log Questions:**
