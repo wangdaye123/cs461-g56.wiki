@@ -10,7 +10,7 @@
 * **Developers:** Zhi Jiang, Isaac T Chan, Zhaoheng Wang
 
 # Weekly Blog
-* [Zhi Jiang]
+* [Zhi Jiang](https://github.com/wangdaye123/cs461-g56/wiki/Zhi-Jiang's-Work-Blog)
 
 # Others
 **Log Questions:**
