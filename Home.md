@@ -13,7 +13,7 @@
 * [Zhi Jiang](https://github.com/wangdaye123/cs461-g56/wiki/Zhi-Jiang's-Work-Blog)
 
 # Others
-**Log Questions:**
+**BLog Questions:**
 * Plans for the coming week
 * Your progress since last week
 * Any problems you encountered
