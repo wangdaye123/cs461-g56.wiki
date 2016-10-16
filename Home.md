@@ -15,6 +15,6 @@
 * Any problems you encountered
 
 **Developers:**
-* [Zhi Jiang](https://github.com/wangdaye123/cs461-g56/wiki/Zhi-Jiang's-Work-Blog)
+* [Zhi Jiang](https://github.com/wangdaye123/cs461-g56/wiki/Zhi-Jiang's-Weekly-Blog)
 * [Isaac Chan ](https://github.com/wangdaye123/cs461-g56/wiki/10-17-2016---Isaac-Chan)
 * [Zhaoheng Wang](https://github.com/wangdaye123/cs461-g56/wiki/weekly-blog-by-Zhaoheng-Wang-(10-14-2016))
