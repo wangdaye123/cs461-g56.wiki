@@ -1,4 +1,4 @@
-[Week 3]()
+[Week 3](https://github.com/wangdaye123/cs461-g56/wiki/Week-3-Blog)
 <br/>
 [Week 4]()
 <br/>
