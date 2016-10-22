@@ -18,5 +18,5 @@ In the last week, we revise our problem statement base on the feedback. After th
 For the requirements document, the lecture shows five general parts about what we need to write such as functionality, security, response time. However, i could not give a clear answer for several parts such as security. For example, we are going to use the database on AWS. Usually, there will be some disaster recovery for the database and we might figure out how to do it.   
 
 ###Plans for the coming week:
-we are going to have a meeting with our client and figure out how to organize our requirements document. Additionally,I am not familiar with latex style so i would like do some research on it.   
+we are going to have a meeting with our client and figure out how to organize our requirements document. Additionally,I am not familiar with latex style so i would like do some research on it. Furthermore, if I have enough time after finishing the requirements document and the research about latex, I will focus on searching the information about how to use Amazon Web Services.
 
