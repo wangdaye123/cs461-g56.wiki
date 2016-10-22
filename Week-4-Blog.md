@@ -11,3 +11,12 @@ There were no problems we encountered. I did worry a little about the condition 
 This next week will be busy. The requirements document seems to need a lot of work. I am not that experienced in LaTeX - some time will be spent on the IEEE formatting. Additionally, we hope to meet with our client as early in the week as possible, so we can clarify some details and be ready to write an excellent requirements document. 
 
 #Zhaoheng Wang
+###Progress since last week:
+In the last week, we revise our problem statement base on the feedback. After that, we send it to our client to check whether fits the requirement about the project. Besides, we meet our TA on Friday. we go though the general process about future meeting and we also ask several question about requirement document such as how detail should our requirement document should be. Furthermore, I do some research about NOSQL database which required by our project. it seems the biggest difference between SQL and NOSQL is SQL database uses the table and the NOSQL uses the document. The NOSQL is more focus on availability and performance.     
+
+###Any problems encountered:
+For the requirements document, the lecture shows five general parts about what we need to write such as functionality, security, response time. However, i could not give a clear answer for several parts such as security. For example, we are going to use the database on AWS. Usually, there will be some disaster recovery for the database and we might figure out how to do it.   
+
+###Plans for the coming week:
+we are going to have a meeting with our client and figure out how to organize our requirements document. Additionally,I am not familiar with latex style so i would like do some research on it.   
+
