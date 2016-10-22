@@ -1,5 +1,13 @@
 # Zhi Jiang
+###Progress since last week:
+In the last week, we have done three things. First one is we fixed some minor mistakes in problem statement according to instructor's feedback. Secondly, we sent our modified document to client and made a appointment with him in next week. Third thing is we met with our TA and talked somethings about requirements documents. As for me, I reviewed some commands of Git because I think I am not familiar to this tool.
 
+###Any problems encountered:
+The most important problem we encountered should be we still have a lot of problems about our project, in the other word, we need more details such as implementation of database and types of sample data. 
+
+###Plans for the coming week:
+We will focus on requirements document in next week.  As I mentioned above, we made an appointment with our client in next week because we need more specific information about project. After meeting with client, we will start to do requirements document. We will read related material and understand how to write correctly requirements. For instance, we need to know differences between functional requirements and non-functional requirements.
+![](https://www.google.com/search?q=%E6%9A%B4%E6%BC%AB&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj9iPPF2O3PAhVP0GMKHVaDBWIQ_AUICCgB&biw=1435&bih=966#imgrc=fTixAAbPgBxL6M%3A)
 # Isaac T Chan
 ###Progress since last week:
 There was not a lot of progress this last week. Because of the extended revision deadline for the problem statement, we were on hold until we received feedback for it. When we did receive feedback, it required very minimal corrections before we sent it again to our client. We also met with our TA for the first time, made plans for meeting with our client, and have a plan for the requirements document, due next week.
