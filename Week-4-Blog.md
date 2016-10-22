@@ -1,6 +1,6 @@
 # Zhi Jiang
 ###Progress since last week:
-In the last week, we have done three things. First one is we fixed some minor mistakes in problem statement according to instructor's feedback. Secondly, we sent our modified document to client and made a appointment with him in next week. Third thing is we met with our TA and talked somethings about requirements documents. As for me, I reviewed some commands of Git because I think I am not familiar to this tool.
+In the last week, we have done three things. First one is we fixed some minor mistakes in problem statement according to instructor's feedback. Secondly, we sent our modified document to client and made an appointment with him in next week. Third thing is we met with our TA and talked somethings about requirements documents. As for me, I reviewed some commands of Git because I think I am not familiar to this tool.
 
 ###Any problems encountered:
 The most important problem we encountered should be we still have a lot of problems about our project, in the other word, we need more details such as implementation of database and types of sample data. 
