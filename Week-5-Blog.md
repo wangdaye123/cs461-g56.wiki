@@ -13,4 +13,4 @@ we have some question about the specific requirement part in requirements docume
 
 
 ###Plans for the coming week:
-Next week, we will do some revise after getting the feedback from TA. Then, send it to our client to check whether fit his requirement. Besides, I would like to do some research about some analyze tool such as tableau because our project need to have some basic reporting and analyzing functionality.    
+Next week, we will do some revision after getting the feedback from TA. Then, send it to our client to check whether fit his requirement. Besides, I would like to do some research about some analyze tool such as tableau because our project need to have some basic reporting and analyzing functionality.    
