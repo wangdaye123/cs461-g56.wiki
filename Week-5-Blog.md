@@ -1,11 +1,14 @@
 # Zhi Jiang
 **Progress since last week:**
+
 In this week, we finished the final draft of problem statement and started to write software requirement specification. This document needs more details about requirements, thus we met our TA again and then we gained many information. In process of writing document, we feel benefits of requirement specification, because we need to completely understand what we do in project, and provide some specific plans to each part, otherwise we cannot complete this document very well. 
 
 **Any problems encountered:**
+
 The third part of document "the specific requirements" is main problem we encountered, because we still have many questions about this part such as interfaces and functional requirements. In fact, according to client's introduction, our project is not very complex and the main part is database, so we will consider which section need to be ignored in this document.
 
 **Plans for the coming week:**
+
 The document is due next week, so the primary task for us is complete this document bases on feedback of TA and client. Probably we need to search more material about database, and find useful information for specific requirements.
 ![](https://upload.wikimedia.org/wikipedia/en/3/39/Wakerlink.jpg)
 
