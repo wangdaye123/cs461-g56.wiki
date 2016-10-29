@@ -10,6 +10,7 @@ The third part of document "the specific requirements" is main problem we encoun
 **Plans for the coming week:**
 
 The document is due next week, so the primary task for us is complete this document bases on feedback of TA and client. Probably we need to search more material about database, and find useful information for specific requirements.
+
 ![](https://upload.wikimedia.org/wikipedia/en/3/39/Wakerlink.jpg)
 
 # Isaac T Chan
