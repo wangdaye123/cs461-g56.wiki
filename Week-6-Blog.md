@@ -27,4 +27,4 @@ Our requirements document still have some problems:
 4 Adding a schedule for the requirements  
 
 ###Plans for the coming week:
-We need to revise our Requirements document and problem statement again. Besides, I would like do more research about loading data and searching data and i believe it will help a lot for the detail design part.
+We need to revise our Requirements document and problem statement again. Besides, I would like do more research about loading data from different source and the algorithm for searching specific data in a file. i believe this will help a lot for the detail design part.
