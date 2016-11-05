@@ -17,7 +17,14 @@ Probably will need to finish up the requirements document and restructure the pr
 
 #Zhaoheng Wang
 ###Progress since last week:
+In this week, we make an appointment with Kirsten about our problem statement and get useful feedback from her. we find that our problem statement need to organize the information more clearly for the readers. Besides, we finish our requirements document and get some feedback from our TA. Furthermore, i do some research about the whole process again and i have a more clearly idea about how this whole process goes.
 
 ###Any problems encountered:
+Our requirements document still have some problems:
+1 The syntax for latex need to change
+2 The content for specific requirements part should be more specific
+3 The format for specific requirement part need to change
+4 Adding a schedule for the requirements  
 
 ###Plans for the coming week:
+We need to revise our Requirements document and problem statement again. Besides, I would like do more research about loading data and searching data and i believe it will help a lot for the detail design part.
