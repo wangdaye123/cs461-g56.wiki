@@ -7,6 +7,7 @@ The problem we need to solve are mistakes in the requirements document. We have 
 
 **Plans for the coming week:**
 We will modify our requirements document as soon as possible and return it to client and TA. We still need to learn more thing about NoSQL.
+
 ![](http://pic.3h3.com/up/2013-5/201352104641108200.jpg)
 
 # Isaac T Chan
