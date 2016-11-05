@@ -26,9 +26,13 @@ In this week, we make an appointment with Kirsten about our problem statement an
 
 ###Any problems encountered:
 Our requirements document still have some problems:
+
 1 The syntax for latex need to change
+
 2 The content for specific requirements part should be more specific
+
 3 The format for specific requirement part need to change
+
 4 Adding a schedule for the requirements  
 
 ###Plans for the coming week:
