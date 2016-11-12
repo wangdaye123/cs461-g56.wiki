@@ -12,10 +12,13 @@ In next week, we will start to do design plan, so it means we must understand co
 
 # Isaac T Chan
 **Progress since last week:**
+We completed the final draft of our requirements document. We added functional requirements, software system attributes, and added more details for performance metrics. We also added a rough schedule based on our functional requirements. There is a rough outline of our technology review.
 
 **Any problems encountered:**
+In researching for the technology review, I found that with the information we have right now about the data and the system, it is difficult to envision the final product. I think we need to get a sample of data to work with, or all of our design and reviews are just speculation and our final product could deviate far from the preliminary design.
 
 **Plans for the coming week:**
+We plan to finish our technology review and start the design document. We will need more details on the design document and may need intermediate meetings with our TA to make sure we're doing it correctly.
 
 #Zhaoheng Wang
 **Progress since last week:**
