@@ -1,9 +1,13 @@
 # Zhi Jiang
 **Progress since last week:**
+In this week, the first thing is that we completed the final draft of requirements document. In this process,  we add two more sections "Hardware interface" and "Software interface". We added more details for functional requirements. Eventually we created our schedule bases on functional requirements. On the other hand, I started to prepare for writing technology review. I have found many materials about each piece I will deal with so they will be useful for me to complete this assignment.
 
 **Any problems encountered:**
+Actually, when I read those materials about my pieces,  I was frustrated, because there are many concepts I don't know. It is hard to understand relationship between some technologies, so I believe that this is the biggest problem I encountered. 
 
 **Plans for the coming week:**
+In next week, we will start to do design plan, so it means we must understand completely all pieces in our product, so probably we need to find more materials or ask corresponding questions to TA or instructor.
+![](http://img.kbhgames.com/2014/09/Dragon-Ball-Advanced-Adventure.jpg)
 
 # Isaac T Chan
 **Progress since last week:**
