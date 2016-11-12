@@ -7,6 +7,7 @@ Actually, when I read those materials about my pieces,  I was frustrated, becaus
 
 **Plans for the coming week:**
 In next week, we will start to do design plan, so it means we must understand completely all pieces in our product, so probably we need to find more materials or ask corresponding questions to TA or instructor.
+
 ![](http://img.kbhgames.com/2014/09/Dragon-Ball-Advanced-Adventure.jpg)
 
 # Isaac T Chan
