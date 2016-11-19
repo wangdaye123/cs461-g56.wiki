@@ -1,9 +1,14 @@
 # Zhi Jiang
 **Progress since last week:**
+We completed technology review and submitted it on Monday. And then we started to do the design document. In this document, we need to focus on how to implement technologies we discussed in the last document. When we met our TA today, we asked some question about our technologies such as what's the difference between data storage and database. TA given us useful suggestions and explanation. And he also provided some basic ideas of big data,so this is a good reminder for us to consider the whole product
 
 **Any problems encountered:**
+The problem is also how we implement these technologies. We need to do more research base on suggestions of TA because we are not familiar with some technologies like the filesystem . 
 
 **Plans for the coming week:**
+As for next week, probably we will meet with our client and talk something about sample data. According to TA's suggestion, we should get sample data as soon as possible because we need to design our product depends on characteristics of these data. On the other hand, we will make a video for our product.
+
+![](http://cdn.bulbagarden.net/upload/thumb/c/c6/094Gengar.png/250px-094Gengar.png)
 
 # Isaac T Chan
 **Progress since last week:**
