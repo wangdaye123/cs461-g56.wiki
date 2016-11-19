@@ -22,7 +22,14 @@ I plan on restructuring our problem statement next week and resubmitting it. I a
 
 #Zhaoheng Wang
 **Progress since last week:**
+on this week, i finish our technology plan which is going to figure out the optimal options for achieving the requirements. This document is a necessary step for our design documents and it is very important. In this document, i choose three pieces of technologies: the first one is to figure out which is the optimal option of the storage way   for dealing with processed data. In this part, i compare the other storage way with database. After that,I compare the sql and nosql database. Finally, I compare three types of nosql databases.because of the research, I benefit a lot and get more clearly understanding for the features of database than before.    
 
 **Any problems encountered:**
+i am going to start our design document however there are several things we have to check with our client:
+1 i need to get some sample data first because our first step is to parse the file. 
+2 i need to figure out the information we need to store.
+3 For the visualization part, i need to check with data analyzer because he is our user. 
 
 **Plans for the coming week:**
+we are planning to have an appointment with our client next week and figure out the questions above.Besides, there are many research for our project. it is very important to get a clear scope of our project before we start to design it. furthermore, we should start to think about the progress report on next week.   
+
