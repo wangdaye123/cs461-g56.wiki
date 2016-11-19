@@ -1,6 +1,6 @@
 # Zhi Jiang
 **Progress since last week:**
-We completed technology review and submitted it on Monday. And then we started to do the design document. In this document, we need to focus on how to implement technologies we discussed in the last document. When we met our TA today, we asked some question about our technologies such as what's the difference between data storage and database. TA given us useful suggestions and explanation. And he also provided some basic ideas of big data,so this is a good reminder for us to consider the whole product
+We completed technology review and submitted it on Monday. And then we started to do the design document. In this document, we need to focus on how to implement technologies we discussed in the last document. When we met our TA today, we asked some question about our technologies such as what's the difference between data storage and database. TA given us useful suggestions and explanation. And he also provided some basic ideas of big data,so this is a good reminder for us to consider the whole product.
 
 **Any problems encountered:**
 The problem is also how we implement these technologies. We need to do more research base on suggestions of TA because we are not familiar with some technologies like the filesystem . 
