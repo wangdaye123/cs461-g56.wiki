@@ -25,8 +25,11 @@ This week we make an appointment with our client and ask for a sample data. The 
 **Any problems encountered:**
 
 The problem is i still confuse about the way that dynamodb store and there are several questions i need to figure out:
+
 1 Does dynamodb requires er diagram?
+
 2 How quicksight works on aws?
+
 3 How to achieve the functionality for database?
 another thing is we don't get our sample and we could not start our design part.
 
