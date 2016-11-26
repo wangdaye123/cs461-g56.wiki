@@ -1,0 +1,27 @@
+# Zhi Jiang
+**Progress since last week:**
+In this week, we met with our client on Monday. The main thing we talked is about sample data. We are doing the design plan for entire product, so sample data can let us understand how to design each part. Another important thing was we completed the revision of problem statement and submitted to Winters. As for myself, we found more information about solution I chose for my parts. I read some developer guide provided by AWS and known some basic idea for building Hadoop framework.
+
+**Any problems encountered:**
+The problem we encountered is we have not got sample data from our client, so it will affect our plan, because sample data is very important for us and all of tasks we will do must depend on sample data.
+
+**Plans for the coming week:**
+The primary is to get sample data for  comping week and then complete design plan as soon as possible. I got grade for my technology review, and I will probably talk feedback with Winters in next week. 
+
+![](http://img3.91.com/uploads/allimg/130902/703-130Z2104111194.jpg)
+
+# Isaac T Chan
+**Progress since last week:**
+
+**Any problems encountered:**
+
+**Plans for the coming week:**
+
+
+#Zhaoheng Wang
+**Progress since last week:**
+
+**Any problems encountered:**
+
+**Plans for the coming week:**
+ 
