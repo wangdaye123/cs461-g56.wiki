@@ -12,10 +12,13 @@ The primary is to get sample data for  comping week and then complete design pla
 
 # Isaac T Chan
 **Progress since last week:**
+We met with our client early in the week and requested a set of sample data. This is very important for the design document because our database structure depends on how the sample data is set up. There are many components that are reliant on the sample data, such as whether or not we need to cleanse, parse, or otherwise process the data before it can be stored in the database. We also restructured our problem statement and sent it to Dr. Winters. 
 
 **Any problems encountered:**
+We are waiting for the set of sample data from our client. Due to the break, we don't know when to expect it but as soon as it does we can inspect it and base some design decisions off of it. 
 
 **Plans for the coming week:**
+Hopefully we receive the set of data as soon as possible. Then we can organize and collaborate on the design document. Additionally at some point we should write the progress report and begin the presentation.
 
 
 #Zhaoheng Wang
