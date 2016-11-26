@@ -20,8 +20,15 @@ The primary is to get sample data for  comping week and then complete design pla
 
 #Zhaoheng Wang
 **Progress since last week:**
+This week we make an appointment with our client and ask for a sample data. The sample data is very important for design document because if we get the sample data then we will figure out the data type we should parse for our project. Besides, the sample data will give a good example about the information we should store into database. I also watch some video about how dynamodb works however it is not very helpful.
 
 **Any problems encountered:**
+The problem is i still confuse about the way that dynamodb store and there are several questions i need to figure out:
+1 Does dynamodb requires er diagram?
+2 How quicksight works on aws?
+3 How to achieve the functionality for database?
+another thing is we don't get our sample and we could not start our design part.
 
 **Plans for the coming week:**
+Once we get the sample data, it is time to start our design document. Furthermore, we might also start to think about the process report and think about how to organize it. 
  
