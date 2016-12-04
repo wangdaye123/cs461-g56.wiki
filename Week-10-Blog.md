@@ -11,10 +11,13 @@ We plan to complete the last assignment on Sunday. And we still need to submit t
 # Isaac T Chan
 
 ###Progress since last week:
+This week we completed our design document. In the beginning of the week we received a sample of data from our client. This data was in a CSV format, which should be simple to load into the database. During our work with the design document, we learned much more about the technologies we will implement. After seeing the format of the data and what types of fields it contains, it made me more confident in my technology choices because I had no conflicts with the data. 
 
 ###Any problems encountered:
+I think that we are still in hypothetical terms when designing our project. The problems we will encounter will be small nuances in the technologies we choose. As of now, I don't think any of us have issues with our technologies or the sample data, but the issues we may have are very difficult to identify without actually implementing the project. Now that we have sample data, we can probably begin to work with it on AWS and experiment, but we will need credentials given to us by our client.
 
 ###Plans for the coming week:
+We plan to complete the progress report on Sunday, 12/4. Also we submitted an unsigned version of the design document and will need to submit the signed version as soon as it is returned to us.
 
 #Zhaoheng Wang
 
