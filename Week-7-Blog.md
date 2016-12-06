@@ -6,7 +6,7 @@ In this week, the first thing is that we completed the final draft of requiremen
 Actually, when I read those materials about my pieces,  I was frustrated, because there are many concepts I don't know. It is hard to understand relationship between some technologies, so I believe that this is the biggest problem I encountered. 
 
 **Plans for the coming week:**
-In next week, we will start to do design plan, so it means we must understand completely all pieces in our product, so probably we need to find more materials or ask corresponding questions to TA or instructor.
+In next week, we will start to do technology review, so it means we must understand completely all pieces in our product, so probably we need to find more materials or ask corresponding questions to TA or instructor.
 
 ![](http://img.kbhgames.com/2014/09/Dragon-Ball-Advanced-Adventure.jpg)
 
