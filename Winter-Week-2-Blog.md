@@ -10,5 +10,14 @@ We are planning to connect our client with the account. On the other hand, we sh
 Obviously, the problem we encountered is the AWS account, we hope we can get it as soon as possible.  
 
 #Isaac T Chan
+###Progress since last week:
+The week before last, we contacted our client for details regarding our AWS account access. We received a reply last week, explaining the difficulties our client is having with billing. We sent another email explaining the urgency and how we are behind schedule. 
+
+###Any problems encountered:
+We are now 2 weeks behind schedule and need to accelerate as soon as we get access to AWS and the data.
+
+###Plans for the coming week:
+Hopefully we receive AWS account access and will begin development as soon as we do.
+
 
 #Zhaoheng Wang
