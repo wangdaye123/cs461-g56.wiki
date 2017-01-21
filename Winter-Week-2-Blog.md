@@ -21,3 +21,11 @@ Hopefully we receive AWS account access and will begin development as soon as we
 
 
 #Zhaoheng Wang
+###Progress since last week:
+In this week, we schedule our group meeting with our TA and we talk about our current process of our project. Unfortunately, we don't get the AWS account access and the data from our client.As a result, some important step can not start yet. we have send an email with our client to check about this problem. 
+
+###Any problems encountered:
+we don't get the account for AWS which is necessary for our project. Besides, i am still unsure for some of the detail for the project. 
+
+###Plans for the coming week:
+we are waiting for client's email and personally i would like to do some research about this project.
