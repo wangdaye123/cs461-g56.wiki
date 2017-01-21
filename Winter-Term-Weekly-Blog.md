@@ -1,4 +1,4 @@
-[Week 2]
+[Week 2](https://github.com/wangdaye123/cs461-g56/wiki/Winter-Week-2-Blog)
 <br/>
 [Week 3]
 <br/>
