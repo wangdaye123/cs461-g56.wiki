@@ -1,12 +1,15 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
+The good news for us is we get the access to AWS in this week, so which means we can start to work on our project formally. My task is to transform data from data storage to database in this project, so I read some developer guides for tools I probably use. 
+
+I will start to work on my task in this weekend, and I will continue reading material for them. If I have any questions I will send email to TA or technical adviser of our client. Finally, I hope I can gain some progress before the next weekend. 
 
 **Plans for the coming week**<br/>
-
+I will start to work on my task in this weekend, and I will continue reading material for them. If I have any questions I will send email to TA or technical adviser of our client. Finally, I hope I can gain some progress before the next weekend. 
 
 **Any problems you encountered**<br/>
-  
+I think the problem is I am not familiar with these tools. In my task, I will use a tool call “EMR”, and it is a little bit complex, so I think I should spend more time to understand it.   
 
 #Isaac T Chan
 
