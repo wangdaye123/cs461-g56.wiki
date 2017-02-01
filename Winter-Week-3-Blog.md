@@ -12,10 +12,13 @@ I think the problem is I am not familiar with these tools. In my task, I will us
 #Isaac T Chan
 
 **Your progress since last week**<br/>
+We got access to AWS this week and have emailed our client for access to the specific tools we require. I reviewed the documents for a refresher for the tasks I'm assigned.
 
 **Plans for the coming week**<br/>
+I want to try loading sample data into the database. It seems that our knowledge about NoSQL tables is lacking and I think that trying to load the data in will help my overall understanding.
 
 **Any problems you encountered**<br/>
+I don't have any issues aside from delayed access to AWS. However, I find that most of my assigned tasks are after the majority of the work (alpha release will work without my contributions) so I want to work with my group on their tasks so I can keep up with the progress.
 
 #zhaoheng wang
 
