@@ -20,9 +20,12 @@ No problems really, in fact this week we realized we aren't as far behind in the
 #zhaoheng wang
 
 **Your progress since last week**<br/>
+On this week, we have the group discussion on Wednesday and we discuss our project current process and the next step for our project. after that, we meet with our TA to talk about our project and the future plan. This week, we all access the AWS server in order to get familiar with our project and after trying some software, we find we might make some changes for our project.
 
 **Plans for the coming week**<br/>
+For the following week, our group plan to load the data from S3 into the DynamoDB by using EMR. We plan to load some sample data into the DynamoDB. If the sample data works, the data we load in the future should be working. After that, we will show it with TA to get some feedback. 
 
 **Any problems you encountered**<br/>
+We need to do some preparation for loading data and we are catching up our schedule.      
 
 
