@@ -1,10 +1,13 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
+In this week, the first thing is we have gained tools we need from our client. We started to discuss a specific plan for next step. And we will start to modify our design document because actually some tools and solutions are different from what we planned before.  
 
 **Plans for the coming week**<br/>
+We will show some results for our TA in next week, Which is we will import data from S3 to Dynamo. This is the very important step in the whole project because all of the unprocessed files will be stored in S3. 
 
 **Any problems you encountered**<br/>
+The problem for me is  I cannot create a cluster successfully because we lack a tool called IAM. I have reported this issue to our client on Friday. I hope it can be solved as soon as possible, otherwise, we could not do next step.
 
 #Isaac T Chan
 
