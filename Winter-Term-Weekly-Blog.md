@@ -4,7 +4,7 @@
 <br/>
 [Week 4](https://github.com/wangdaye123/cs461-g56/wiki/Winter-Week-4-Blog)
 <br/>
-[Week 5]
+[Week 5](https://github.com/wangdaye123/cs461-g56/wiki/Winter-Week-5-Blog)
 <br/>
 [Week 6]
 <br/>
