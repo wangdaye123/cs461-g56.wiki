@@ -20,7 +20,10 @@ No problems. We did switch the tools we're using a little bit so that will have 
 #zhaoheng wang
 
 **Your progress since last week**<br/>
+This week we have schedule an appointment with our data analyzer on Tuesday to talk about our project in loading data part.It seems there needs permission for using the hive table. Because of this, we choose another way. We use the python to download the csv file in s3 then convert it into txt file. After that, we use the file i/o in python and load the data into dynamodb on Wednesday.  
 
 **Plans for the coming week**<br/>
+next week, we will need to revise our document. After that, we will do the progress report and presentation slide. Besides, we also need to do our presentation next week. Furthermore,we need to change our sample data next week and load the data again into dynamodb. Since there are many things to do next week, we will probably start our next step the week after next week.   
 
-**Any problems you encountered**<br/>     
+**Any problems you encountered**<br/> 
+On Thursday, we schedule an appointment again with the data analyzer and check the data. it seems we need to do some changes for the data. Because some of the data are not necessary and some important are not in the sample data that they give us.      
