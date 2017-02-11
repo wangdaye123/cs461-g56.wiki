@@ -1,10 +1,13 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
+In last week, first of all, we created a NoSQL table for storing our sample data. Secondly, we created an EC2 instance for performing some operations we need to other AWS services such as S3 and DynamoDB. Thirdly, we completed loading sample data into database from S3. Specifically, we used a python script to read a CSV file stored sample data in S3 and then connect to database for loading data.
 
 **Plans for the coming week**<br/>
+First of all, we would like to record our progress report on Tuesday in next week. Secondly, we would like to complete midterm report. We still need to revise our design document because there are some steps which are different from our original plan. As for myself, I will try to improve my python script, because now it just implements this function but we can make it better.
 
 **Any problems you encountered**<br/>
+In our original plan, we would like to use Hive table to complete task about loading data, but actually, we did not get permission for EMR so we had to choose another solution python script if we want to complete it as soon as possible. The main problem I encountered is I am not familiar with library of python this service needs, so I spent lots of time to read document.
 
 #Isaac T Chan
 
