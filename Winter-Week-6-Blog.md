@@ -1,13 +1,13 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
-
+In this week, we have completed the midterm progress presentation and report. In presentation, we showed off our project at some alpha level functionalities such as importing data and visualization of data. On the other hand, we have revised some documents includes Requirement Document and Technology Review. Finally, we created OneNote and organized all materials and documents on OneNote.
 
 **Plans for the coming week**<br/>
-
+In this week, we have completed the midterm progress presentation and report. In presentation, we showed off our project at some alpha level functionalities such as importing data and visualization of data. On the other hand, we have revised some documents includes Requirement Document and Technology Review. Finally, we created OneNote and organized all materials and documents on OneNote.
 
 **Any problems you encountered**<br/>
-
+In this week, I did not encounter any problems.
 
 #Isaac T Chan
 
