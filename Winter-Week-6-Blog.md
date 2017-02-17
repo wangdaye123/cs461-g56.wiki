@@ -12,12 +12,13 @@
 #Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week, we scrambled to complete all the requirements for the midterm progress report. This included meeting to record our presentation, revising documents, and completing the OneNote. In the OneNote, we added an organizational scheme for our poster.
 
 **Plans for the coming week**<br/>
-
+During my review of my midterm progress, I realized that I hadn't done much personally regarding the project due to our task division. Actually there are still a few more weeks before I'm scheduled to begin my portions (have to begin after we have a working solution). But there's many requirements I need to work on my tasks, including getting data from our client and consulting with the data analyzer to see what kinds of analysis we should try.
 
 **Any problems you encountered**<br/>
+Not really. Probably just need to talk to our client and data analyzer to be ready to implement my portions.
 
 #zhaoheng wang
 
