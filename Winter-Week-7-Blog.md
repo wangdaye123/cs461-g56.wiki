@@ -1,10 +1,13 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
+In this week, I started to improve my portion. On the other hand, we send design document to our client for signature, because we did some changes on it. 
 
 **Plans for the coming week**<br/>
+In the next week, I think we should have an appointment with our client because we should report to our client what we did in several weeks ago specifically.  I will continue to improve my portion and test it.
 
 **Any problems you encountered**<br/>
+We did not get the signature on time, so I just hope we can get it as soon as possible.
 
 #Isaac T Chan
 
