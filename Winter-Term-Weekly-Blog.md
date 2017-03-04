@@ -10,7 +10,7 @@
 <br/>
 [Week 7](https://github.com/wangdaye123/cs461-g56/wiki/Winter-Week-7-Blog)
 <br/>
-[Week 8]
+[Week 8](https://github.com/wangdaye123/cs461-g56/wiki/Winter-week-8-blog)
 <br/>
 [Week 9]
 <br/>
