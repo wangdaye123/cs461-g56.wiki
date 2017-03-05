@@ -12,13 +12,13 @@ The problem I encountered is I did not complete function to create a table autom
 #Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we received our signed design document from our client. He included a suggestion to meet with the data analyzer, which we were already planning to do. After meeting with her on Wednesday, we got several suggestions about the pipeline from S3 to the database, and creating two other tables with identifiable data (MAC address, ONID) with a hashed unique key to tie them back to the main data. This is something we will implement with fake ONID and MAC address, due to the sensitivity of the data.
 
 **Plans for the coming week**<br/>
-
+The data analyzer gave us some suggestions that we plan to implement, including hashed user identifiers and also replicating data to check database performance. She will send us some code to test data analysis as well. Finally we have a class this week on Thursday, so our group should meet and prepare a little bit before presenting in that class.
 
 **Any problems you encountered**<br/>
-
+No problems this week.
 
 #Zhaoheng Wang
 
