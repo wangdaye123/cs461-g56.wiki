@@ -1,12 +1,13 @@
 #Zhi Jiang
 
 **Your progress since last week**<br/>
-
+In this week, we learned some experiences about Expo in class on Thursday. 
 
 **Plans for the coming week**<br/>
-
+As for next week, we have a lot of things. We will go to test your program by real data. On the other hand, we need to complete the progress video and progress report, and finally, we have to finish the poster. 
 
 **Any problems you encountered**<br/>
+No problems in this week
 
 
 #Isaac T Chan
