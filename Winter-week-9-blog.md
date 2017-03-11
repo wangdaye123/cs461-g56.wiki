@@ -12,13 +12,13 @@
 #Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we met with the TA on Wednesday and discussed the deliverables for the coming week. Then we had class on Thursday and learned more about how to conduct ourselves during expo. 
 
 **Plans for the coming week**<br/>
-
+During our meeting with our TA we talked about the current state of the project and I realized that for us to use real data in the expo, even with hashing, we have to have at least one group member able to access to real data. I'll probably send an email to our client/data analyzer and see if we have to meet in person. We also have a meeting on Wednesday of next week to record the final report presentation.
 
 **Any problems you encountered**<br/>
-
+Aside from requiring real data, nothing. Unless stressing about the million things due in this class counts as a problem.
 
 #Zhaoheng Wang
 
