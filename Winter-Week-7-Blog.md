@@ -1,4 +1,4 @@
-#Zhi Jiang
+# Zhi Jiang
 
 **Your progress since last week**<br/>
 In this week, I started to improve my portion. On the other hand, we send design document to our client for signature, because we did some changes on it. 
@@ -9,7 +9,7 @@ In the next week, I think we should have an appointment with our client because 
 **Any problems you encountered**<br/>
 We did not get the signature on time, so I just hope we can get it as soon as possible.
 
-#Isaac T Chan
+# Isaac T Chan
 
 **Your progress since last week**<br/>
 This week we sent our updated design document to our client for approval and signature. 
@@ -20,7 +20,7 @@ This coming week I need to contact our client and data analyzer for approval on 
 **Any problems you encountered**<br/>
 We haven't yet received a signature for the design document from our client and need to submit it by today.
 
-#zhaoheng wang
+# zhaoheng wang
 
 **Your progress since last week**<br/>
 On this week, we meet with our TA on Wednesday to talk about the current process of our project and we send our design document to our client for asking the signature. 
