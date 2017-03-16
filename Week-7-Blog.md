@@ -20,7 +20,7 @@ In researching for the technology review, I found that with the information we h
 **Plans for the coming week:**
 We plan to finish our technology review and start the design document. We will need more details on the design document and may need intermediate meetings with our TA to make sure we're doing it correctly.
 
-#Zhaoheng Wang
+# Zhaoheng Wang
 
 **Progress since last week:**
 In this week, we revise our Requirements document again base on our TA's feedback. We first change the functional requirement part and make this part more detail. Besides, we add performance requirement part and system attribute part which let reader understand our system more clearly. Furthermore, we make a schedule in gantt chart which give a clearly schedule for our project.
