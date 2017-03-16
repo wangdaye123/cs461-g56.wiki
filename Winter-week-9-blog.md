@@ -1,4 +1,4 @@
-#Zhi Jiang
+# Zhi Jiang
 
 **Your progress since last week**<br/>
 In this week, we learned some experiences about Expo in class on Thursday. 
@@ -10,7 +10,7 @@ As for next week, we have a lot of things. We will go to test your program by re
 No problems in this week
 
 
-#Isaac T Chan
+# Isaac T Chan
 
 **Your progress since last week**<br/>
 This week we met with the TA on Wednesday and discussed the deliverables for the coming week. Then we had class on Thursday and learned more about how to conduct ourselves during expo. 
@@ -21,7 +21,7 @@ During our meeting with our TA we talked about the current state of the project 
 **Any problems you encountered**<br/>
 Aside from requiring real data, nothing. Unless stressing about the million things due in this class counts as a problem.
 
-#Zhaoheng Wang
+# Zhaoheng Wang
 
 **Your progress since last week**<br/>
 On the Tuesday night of this week, we change the table organization base on the suggestion from data analyzer after that we reload the sample data again. On Wednesday, we have an appointment with our TA to discuss our current process and the meeting on Thursday morning. On Thursday, we discuss our project with other group in class time.    
