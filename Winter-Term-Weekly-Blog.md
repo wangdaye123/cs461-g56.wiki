@@ -14,4 +14,4 @@
 <br/>
 [Week 9](https://github.com/wangdaye123/cs461-g56/wiki/Winter-week-9-blog)
 <br/>
-[Week 10]
+[Week 10](https://github.com/wangdaye123/cs461-g56/wiki/Winter-week-10-blog)
