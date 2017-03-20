@@ -1,11 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
-
+We met with our client in this week.  We discussed his questions about midterm progress report, also he given us some suggestions for this project. We got a new workflow diagram; this is very important for us because we can improve functions of our project according to this diagram. On the other hand, we still completed the presentation for winter term progress.
 
 **Plans for the coming week**<br/>
+As for the coming week, we would like complete winter term progress report as soon as possible.
 
 **Any problems you encountered**<br/>
+No problems in this week
 
 
 
