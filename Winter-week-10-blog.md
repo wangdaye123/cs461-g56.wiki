@@ -14,12 +14,13 @@ No problems in this week
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week, our group met to complete the recording of our presentation. Additionally, we had a meeting with our client to update him on our progress and get a signature for our week 6 progress report. We received a workflow diagram, which was their expectations for our progress. It aligned quite well with our solution, and we plan to update our design document with this workflow. 
 
 **Plans for the coming week**<br/>
+The next week I plan to complete my individual progress report. 
 
 **Any problems you encountered**<br/>
-
+There was some miscommunication between our client and us. He had thought that our midterm progress report was the final report, so some of the content didn't make sense with that assumption. We clarified this in our meeting.
 
 # Zhaoheng Wang
 
