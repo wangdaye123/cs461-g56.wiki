@@ -17,4 +17,4 @@
 **Blog:**
 * [Fall Term](https://github.com/wangdaye123/cs461-g56/wiki/Fall-Term-Weekly-Blog)
 * [Winter Term](https://github.com/wangdaye123/cs461-g56/wiki/Winter-Term-Weekly-Blog)
-* [Spring Term]()
+* [Spring Term](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Term-Weekly-Blog)
