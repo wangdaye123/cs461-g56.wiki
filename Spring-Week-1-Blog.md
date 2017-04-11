@@ -1,10 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
+There is no any progress.
 
 **Plans for the coming week**<br/>
+We need to complete our poster as soon as possible. We still need to extra credits.
 
 **Any problems you encountered**<br/>
+There is no any problem.
 
 # Isaac T Chan
 
