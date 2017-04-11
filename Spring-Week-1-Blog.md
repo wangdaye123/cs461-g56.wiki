@@ -23,7 +23,10 @@ No problems this week.
 # Zhaoheng Wang
 
 **Your progress since last week**<br/>
+On this week, i add a workflow for the design document base on the feedback which get from our client. After that, our group schedule a time for meeting with TA every week. 
 
 **Plans for the coming week**<br/>
+For the next week, we will start to revise our poster since the poster is due very soon. Besides, we will also do some preparation for the Expo.
 
 **Any problems you encountered**<br/>
+Currently we have no problem for our project.
