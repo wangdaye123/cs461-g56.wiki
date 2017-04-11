@@ -4,7 +4,7 @@
 There is no any progress.
 
 **Plans for the coming week**<br/>
-We need to complete our poster as soon as possible. We still need to extra credits.
+We need to complete our poster as soon as possible. We still need to do extra credits with other group.
 
 **Any problems you encountered**<br/>
 There is no any problem.
