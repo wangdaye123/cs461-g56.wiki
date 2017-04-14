@@ -1,12 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
-
+We met with our TA on Monday, and she gave us some guidance about what we should do in this term. On Friday, we still did extra credit with another group in Winters' office. We got some feedback and suggestion about poster and presentation.
 
 **Plans for the coming week**<br/>
-
+As for next week, we will finish the draft of our poster based on feedback from Winters and another group. We will still send it to our client for feedback.
 
 **Any problems you encountered**<br/>
+There is no any problem so far.
 
 
 # Isaac T Chan
