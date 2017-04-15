@@ -13,13 +13,13 @@ There is no any problem so far.
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we met with our TA on Monday to talk about things we need to turn in, the current state of our project, and the plan for the rest of the term. Then, on Friday we had a meeting with Dr. Winters and another group to review our poster and practice presentations.
 
 **Plans for the coming week**<br/>
-
+We received some feedback regarding our poster and will incorporate it over the weekend. We have another draft due on Monday, and will turn it in with our changes then. Additionally we'd like to send it to our client too see what he thinks. I also should send an email to the data analyst to obtain the rudimentary analysis script.
 
 **Any problems you encountered**<br/>
-
+Not really but we should be in better contact with our client this term. We'll send him our poster draft and see what he thinks.
 
 # Zhaoheng Wang
 
