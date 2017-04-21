@@ -2,9 +2,9 @@
 <br/>
 [Week 2](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-2-Blog)
 <br/>
-<!---[Week 3](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-3-Blog)
+[Week 3](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-3-Blog)
 <br/>
-[Week 4](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-4-Blog)
+<!---[Week 4](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-4-Blog)
 <br/>
 [Week 5](https://github.com/wangdaye123/cs461-g56/wiki/Spring-Week-5-Blog)
 <br/>
