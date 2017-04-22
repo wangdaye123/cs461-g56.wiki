@@ -11,13 +11,13 @@
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+On Monday, we met with our TA to discuss coming deadlines and the current state of our project. We also sent an email to the data analyst to obtain code in order to test the usability of our implemented database. Additionally, we submitted our second poster draft and also sent a copy to our client. On Wednesday, we had class. Later in the week, we received the code from the data analyst.
 
 **Plans for the coming week**<br/>
-
+The code we received from our data analyst will need to be ran on AWS. I plan on testing this next week. Additionally we will revise our poster, probably along with a meeting with our client. We need to clarify the deliverable "price model with locally hosted hardware" to make sure we meet the expectations of our client and professors, which we can do at our client meeting. Also, we need to remember to get written approval for using the "OSU Information Services" logo on our poster. Finally, I need to submit my model release form.
 
 **Any problems you encountered**<br/>
-
+We haven't received poster feedback from our client for the second draft.
 
 # Zhaoheng Wang
 
