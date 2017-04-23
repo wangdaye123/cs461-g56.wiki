@@ -1,11 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
+In this week, we talked about our current state with our TA and we also get a code used to test our project from the data analyst.
 
 **Plans for the coming week**<br/>
+As for next week, we will go to test our project by using test code. On the other hand, if we get the feedback from the client, we still modify our poster again.
 
 **Any problems you encountered**<br/>
-
+we are waiting for feedback for our poster from the client.
 
 
 # Isaac T Chan
