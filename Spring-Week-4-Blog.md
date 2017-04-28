@@ -1,12 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
+In this week, our TA checked the status of the project on Monday. The second thing is we got the feedback about our poster from the client. According to his feedback, we revised our poster and then we got the signature from him.
 
 **Plans for the coming week**<br/>
+We will go to finish our entire project as soon as possible. On the other hand, we need to do document assignments such as progress reports.
 
 **Any problems you encountered**<br/>
-
-
+There is no any problem so far.
 
 # Isaac T Chan
 
