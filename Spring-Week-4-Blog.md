@@ -23,10 +23,10 @@ There is no any problem so far.
 
 
 **Your progress since last week**<br/>
-On this Monday, our group schedule an appointment with our TA. Jiangzhi and me go through the steps how to load data and create visulization on QuickSight with our TA. Jiangzhi and me check out the first two requirement on the project. However, Issac is still working on the third part and he is not coming to the meeting. On Tuesday, our client email back the feedback for our poster. So I revise the poster based on the feedback and send back for asking a signature.On wednesday, we get the signature for our poster.
+On this Monday, our group schedule an appointment with our TA. Zhi Jiang and I go through the steps how to load data and create the visualization on QuickSight with our TA. Zhi Jiang and I check out the first two requirements on the project. However, Issac is still working on the third part and he is not coming to the meeting. On Tuesday, our client email back the feedback for our poster. So I revise the poster based on the feedback and send back for asking a signature.On Wednesday, we get the signature for our poster.
 
 **Plans for the coming week**<br/>
-Since the Expo will come soon, I will do some practice for the speech. Besides, most of my job are finished on last term. Therefore, I would like to figure out whether my job can be optimized or not.
+Since the Expo will come soon, I will do some practice for the speech. Besides, most of my job are finished on the last term. Therefore, I would like to figure out whether my job can be optimized or not.
 
 **Any problems you encountered**<br/>
-Currently, we get the permission from our client for the logo on the poster. Jiang Zhi and me have finish our parts but we are not sure whether Issac finish his part since he miss the group meeting. 
+Currently, we get the permission from our client for the logo on the poster. Jiang Zhi and I have finished our parts but we are not sure whether Issac finishes his part since he misses the group meeting. 
