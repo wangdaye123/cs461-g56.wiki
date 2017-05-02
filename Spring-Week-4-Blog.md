@@ -12,12 +12,13 @@ There is no any problem so far.
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we received feedback for our poster from our client and revised it. Then we got a signature for both the use of the logo and approval for our poster. I worked with our client and data analyst to get access to EMR to prove feasibility and also to assess client expectations for a cost comparison.
 
 **Plans for the coming week**<br/>
+I wasn't able to get access to EMR and need to in the coming week, as well as prove feasibility by running a sample analysis script within EMR against our database. The proof of feasibility won't need to go in GitHub before the code freeze so we're fine on that account. I also know what I need to do for the cost comparison and will do that as soon as possible.
 
 **Any problems you encountered**<br/>
-
+AWS permissions weren't granted so the proof of feasibility must wait until I can access EMR. Additionally I don't yet have an estimate for future usage, so for the cost comparison I have to wait until those numbers will be given to me before I can do that cost comparison. The comparison won't have any code involved, and will simply be a document. I'll put it in GitHub after the code freeze, as soon as those numbers are given to me.
 
 # Zhaoheng Wang
 
