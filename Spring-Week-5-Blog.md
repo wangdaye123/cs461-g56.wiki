@@ -1,13 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
-
+In this week, TA canceled the meeting, so we did not meet with her on Monday. Another thing is that I completed the wired assignment. I still introduced our project to my partner. 
 
 **Plans for the coming week**<br/>
-
+I will finish midterm progress report in next week.
 
 **Any problems you encountered**<br/>
-
+There is no any problem so far.
 
 # Isaac T Chan
 
