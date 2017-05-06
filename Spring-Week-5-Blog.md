@@ -12,13 +12,13 @@ There is no any problem so far.
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we submitted our poster for printing after we got it client/instructor approved. I continued to work with the data analyst to connect to EMR and gained access. After gaining access, I ran the code provided, after making modifications for it to work within the AWS environment. None of this needed to be documented, as it was a proof of feasibility for our client's benefit and to ensure our project is finished.
 
 **Plans for the coming week**<br/>
-
+I still haven't received an estimate for future usage so I can't complete the cost comparison. I'll plan on sending a follow-up email for those numbers if I don't receive them by Monday. I think next week the midterm progress report is due, so I'll do that next week.
 
 **Any problems you encountered**<br/>
-
+Haven't received usage estimates.
 
 # Zhaoheng Wang
 
