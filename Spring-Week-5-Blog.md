@@ -30,4 +30,4 @@ On this week, I introduce the project of my group with the classmate that instru
 For the next week, the midterm report will come soon. So I plan to start to writing the midterm report. Besides, I would like to introduce my project again with the partner who assigned for WRIED card assignment. Because I think some of the point I introduce is not very clear. 
 
 **Any problems you encountered**<br/>
-Currently, there is no problem for my part. But it seems Issac is still working on his part.
+Currently, There is no any problem for me.
