@@ -12,12 +12,13 @@
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we focused on our midterm progress report. We met Friday afternoon to record the video and will complete the document over the weekend. I also sent a follow-up email to our client for an estimation so I can complete the cost comparison requirement.
 
 **Plans for the coming week**<br/>
+The coming week we will submit our progress report on Monday. The rest of the week will be preparation for Expo on Friday.
 
 **Any problems you encountered**<br/>
-
+Still haven't been able to start the cost comparison requirement.
 
 # Zhaoheng Wang
 
