@@ -23,10 +23,11 @@
 
 
 **Your progress since last week**<br/>
+In this week, we schedule an appointment with our TA to discuss current process for our project. We also ask some question about the midterm report and the midterm video. We are working on the slide for midterm report on Thursday and finished it on Friday. On Friday morning, I personally finish my midterm report and do some practice for the expo. Besides, our group are recording the midterm video on Friday afternoon. 
    
-
 **Plans for the coming week**<br/>
+In next week, we plan to schedule an appointment with our client to talk about our project. We will check our project with the data analyst since the data analyst is the only user for our project. Besides, the expo is coming on Friday next week. Therefore, I would like to do more preparation for the expo. 
  
-
 **Any problems you encountered**<br/>
+Currently, I finished my job which is designing the data structure for the DynamoDB and the workflow for loading new data. Besides, I finished the rudimentary analysis on QuickSight. However, I think it is better to check the current situation with our client and make sure our project are in the correct direction. Thus, our group plan to schedule an appointment with client. 
 
