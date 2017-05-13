@@ -1,13 +1,13 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
-
+We went to complete the midterm progress in this week. Today we completed the video and then we planned to finish the midterm progress document on the weekend. 
 
 **Plans for the coming week**<br/>
-
+We will complete midterm progress document as soon as possible, and we will go to do expo!
 
 **Any problems you encountered**<br/>
-
+There is no any problem so far.
 
 # Isaac T Chan
 
