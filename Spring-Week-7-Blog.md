@@ -1,7 +1,7 @@
 # Zhi Jiang
 
 **Your progress since last week**<br/>
-On Monday, we complete midterm progress and sent them to instructors and TA. On Friday, we‘re done Expo well. We introduced our project to other people and answered their question in the Expo.
+On Monday, we completed midterm progress and sent them to instructors and TA. On Friday, we‘re done Expo well. We introduced our project to other people and answered their question in the Expo.
 
 **Plans for the coming week**<br/>
 I think in the week we will discuss our project with our client. We would like to know does he have any opinion on our work.
