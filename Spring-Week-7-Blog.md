@@ -12,13 +12,13 @@ I don't have any problems
 # Isaac T Chan
 
 **Your progress since last week**<br/>
-
+This week we submitted our midterm progress report and presented our poster at Expo.
 
 **Plans for the coming week**<br/>
-
+I have a final deliverable for our client - the cost analysis. I'll complete this next week. We might also meet with him and see if he'd like us to do any further work in the next couple weeks.
 
 **Any problems you encountered**<br/>
-
+No issues.
 
 # Zhaoheng Wang
 
