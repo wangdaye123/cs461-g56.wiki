@@ -12,12 +12,15 @@ Expo was a marathon of finding different ways to describe something I have alrea
 If I can redo the project from Fall term, I would like to tell myself research more information about the project such as workflow and tools. Besides, I would also tell myself to ask more questions to understand the whole project. It is important to have some background knowledge for the whole project. Otherwise, it might cost much time to figure out. Take my project as an example, the project my group work on is to deal with the big data on the Amazon web service. At first, I have no idea about how to start the project. Therefore, I search online about the big data analysis. However, there are many ways to do that so it is hard to decide which is the best way for dealing with the big data. Besides, I am not familiar with Amazon web service. Thus, I can only guess the step before starting this project. Because of this, we spend a lot of time on asking the permission for using the tool.
 
 #### Skill learned
+
 I think the most useful skill I learned will be how to solve a problem in the short time. I think it is very important skill for most of the computer science students. With the technology developing, there will be lots of problems in our daily life. Therefore, this skill become more and more important to us. Besides, another important skill I learned teamworking. I believe it is also important skill because most of project requires to work in a team. Thus, a good teamworking makes the work more efficient. I believe these two skills help me to work better in the future work. 
 
-####Project like and dislike
+#### Project like and dislike
+
 I think the whole project is very interesting. Currently, there are many places require the big data analysis. For example, there are more people shopping in Amazon on the festival. The Amazon company needs the big data analysis to figure out whether the server can work normally if there are many people shopping online in the same time. The part I don’t like will be researching part, there are many different tools can be used for the project and it is very hard to decide which one is the optimal choice. For example, we can use the Nosql or sql database as the storage way. However, the Nosql will be easy to load data but it is hard to search data. The sql database will be hard for loading the data but easily to search the data.
 
-####Teammates, if I am the client and if continued next year
+#### Teammates, if I am the client and if continued next year
+
 I think I am benefits a lot from working with the other two teammates. I believe the most important skill I learn from the teammates is how to work efficient.If I am the client, I think I will be satisfied with the work because the project fits all the requirements and each group members communicates with the client frequently.Currently, the data our project use simple data which doesn’t real ONID and MAC address. However, if the project were to be continued, the real data will be stored and the whole project will be applying into the real situation.
 
 #### Expo experience
