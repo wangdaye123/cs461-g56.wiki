@@ -2,7 +2,10 @@
 
 
 # Isaac T Chan
-
+###Retrospect:
+For me, this project did not have a focus on development and has been an exercise in writing and documentation, with occasional collaboration and scheduling. So a pretty standard software engineering experience. If I were to redo the project from fall term, I would spend more time on development in fall term, and less in winter. The project was structured in that there was initial requirements and design in fall term. However, without access to sample data and AWS, it was difficult to determine the exact structure of the project. When we started development in the winter, it quickly deviated from the design document and the technologies we said we would use. I've learned a lot about writing documents in LaTeX and making nice charts. I think that a lot of the documentation skills could be utilized in the future. Unfortunately, the overload of documentation necessary in this project has taught me a healthy distaste of documentation. I enjoy working within AWS but the scope of the project was not ideal for me. It was targeted at people with zero experience in AWS and was a bit trivial for me. However, our client was very happy with our final outcomes and found it to be a very nice proof of concept for future infrastructure at OSU. I think this project could easily be carried on for next year and be actually implemented into a workable pipeline, processing real data as it comes in. However, this might not be feasible as the data cannot be seen by students.
+###Expo Experience
+Expo was a marathon of finding different ways to describe something I have already described many times before. I found that our project did not generate a lot of interest with the majority of expo viewers. We never had to describe our project to children, or high schoolers. Instead, we did get some industry representatives. I was looking forward to being challenged by their questions, but found that most of them, once they understood the outcomes and processes, found it interesting and then left. I think that if we were able to implement our solution faster, and transfer it to the data analysts sooner to get actual results instead of hypothetical ones, we could potentially have generated more interest in the crowd and have us be more engaged in the expo.
 
 # Zhaoheng Wang
   
