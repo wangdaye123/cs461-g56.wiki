@@ -1,5 +1,13 @@
 # Zhi Jiang
 
+In the fall term, I chose this project because I was interested in big data, but I did not understand it. Through these three terms, I have a preliminary understanding of big data and cloud computing, which is a pretty good experience for me. If I was to redo the project, I will tell myself that I should spend more time learning the knowledge involved in the project. When we did technology review document, I mentioned that we would use a tool called "Lambda," but when we were implementing the project, we did not use this tool. Thus this mistake was caused by my lack of knowledge of these tools.
+
+Throughout the process, the skills I have learned are about the use of cloud computing services and the design of large data workflow. Also, I also learned to be more skilled in using GitHub and Latex. I did not intend to work on big data or cloud computing later, but the project made me aware of the importance of the data. 
+
+If I were the client for this project, I would be satisfied with the work, because I am well conscious of my efforts for this project. If this project were continued next year, I think a user interface should be a good choice for this project. The user interface can provide visualization of analysis results to students.
+
+Expo is an excellent experience for me. I was very happy to explain to others what we have done. Throughout the process, I found myself not very good at introducing our projects in simple language. Not everyone knows the technology, so Expo teaches me how to give a clear account of those who know nothing about the technology.
+
 
 # Isaac T Chan
 #### Retrospect:
